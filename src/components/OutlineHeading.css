@@ -1,0 +1,12 @@
+.outline-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--color-text-bright);
+}
+
+.outline-heading__line {
+  display: block;
+  overflow: visible;
+}

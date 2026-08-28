@@ -1,0 +1,91 @@
+.avatar3d {
+  --rx: 0deg;
+  --ry: 0deg;
+  --mx: 50%;
+  --my: 50%;
+  width: 100%;
+  max-width: 320px;
+  margin-inline: auto;
+  aspect-ratio: 4 / 5;
+  perspective: 900px;
+}
+
+.avatar3d__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--color-border-dark);
+  background: var(--gradient-accent);
+  box-shadow: 0 30px 60px rgba(13, 5, 0, 0.35);
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.avatar3d__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transform: translateZ(0);
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.avatar3d__glare {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0) 45%
+  );
+  mix-blend-mode: overlay;
+}
+
+.avatar3d__frame {
+  position: absolute;
+  inset: 10px;
+  z-index: 3;
+  border: 1px solid rgba(236, 233, 227, 0.45);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+.avatar3d__id {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 18px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.avatar3d__kicker {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(236, 233, 227, 0.85);
+}
+
+.avatar3d__name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--color-paper-bright);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
