@@ -11,7 +11,7 @@ import roleta from "./assets/projects/roleta.jpg";
 export const profile = {
   name: "Jhonathan Henrique",
   role: "Software Developer",
-  email: "jhonathanhgeronimo@gmail.com",
+  email: "contato@jhonathanhenrique.com.br",
   github: "https://github.com/JhonathannHenrique",
   linkedin: "https://www.linkedin.com/in/jhonathannhenrique/",
   bio: "Desenvolvedor de software focado em construir produtos digitais rápidos, acessíveis e bem estruturados — do backend à interface. Gosto de transformar problemas complexos em soluções simples de usar.",
