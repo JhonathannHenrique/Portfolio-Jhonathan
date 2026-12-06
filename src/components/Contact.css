@@ -91,3 +91,23 @@
 .contact__social:hover {
   color: var(--color-accent);
 }
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+@media (max-width: 620px) {
+  .contact__actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .contact__actions .btn {
+    font-size: 13px;
+    padding: 14px 18px;
+  }
+}

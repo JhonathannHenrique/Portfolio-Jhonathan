@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import useHydrated from "../useHydrated";
 import "./Typewriter.css";
 
 const reduceMotion =
@@ -12,7 +13,9 @@ export default function Typewriter({
   className = "",
 }) {
   const [wordIndex, setWordIndex] = useState(0);
-  const [subIndex, setSubIndex] = useState(reduceMotion ? words[0].length : 0);
+  // Starts empty on the server and in the browser alike, so hydration matches.
+  const hydrated = useHydrated();
+  const [subIndex, setSubIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
@@ -41,7 +44,7 @@ export default function Typewriter({
 
   return (
     <span className={`typewriter ${className}`}>
-      {words[wordIndex].substring(0, subIndex)}
+      {reduceMotion ? (hydrated ? words[0] : "") : words[wordIndex].substring(0, subIndex)}
       <span className="typewriter__cursor" aria-hidden="true">
         |
       </span>

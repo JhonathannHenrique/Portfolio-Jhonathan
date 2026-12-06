@@ -1,7 +1,7 @@
 import CodeField from "./CodeField";
 import OutlineHeading from "./OutlineHeading";
-import { GithubIcon, LinkedinIcon, MailIcon } from "./icons";
-import { profile } from "../data";
+import { GithubIcon, LinkedinIcon, MailIcon, WhatsappIcon } from "./icons";
+import { profile, business } from "../data";
 import "./Contact.css";
 
 export default function Contact() {
@@ -19,9 +19,14 @@ export default function Contact() {
       </h2>
 
       <div className="container contact__bottom">
-        <a href={`mailto:${profile.email}`} className="btn btn--accent">
-          <MailIcon width="18" height="18" /> {profile.email}
-        </a>
+        <div className="contact__actions">
+          <a href={business.whatsappUrl} target="_blank" rel="noreferrer" className="btn btn--accent">
+            <WhatsappIcon width="18" height="18" /> WhatsApp {business.whatsapp}
+          </a>
+          <a href={`mailto:${profile.email}`} className="btn btn--outline">
+            <MailIcon width="18" height="18" /> {profile.email}
+          </a>
+        </div>
 
         <div className="contact__socials">
           <a href={profile.github} target="_blank" rel="noreferrer" className="contact__social">

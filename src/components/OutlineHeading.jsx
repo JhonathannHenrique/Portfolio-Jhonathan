@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef, useState } from "react";
+import useHydrated from "../useHydrated";
 import "./OutlineHeading.css";
 
 const FONT_FAMILY = '"Inter Tight", "Inter", sans-serif';
@@ -27,6 +28,10 @@ function measureLine(text) {
 export default function OutlineHeading({ lines, minSize = 30, maxSize = 118, className = "" }) {
   const wrapRef = useRef(null);
   const [fontSize, setFontSize] = useState(maxSize);
+  // The SVG lines are measured with a canvas, which only exists in the browser.
+  // On the pre-rendered HTML the heading stays empty (its text lives in the
+  // parent's aria-label) and the lines appear right after hydration, before paint.
+  const mounted = useHydrated();
 
   useLayoutEffect(() => {
     const el = wrapRef.current;
@@ -64,7 +69,7 @@ export default function OutlineHeading({ lines, minSize = 30, maxSize = 118, cla
 
   return (
     <div ref={wrapRef} className={`outline-heading ${className}`}>
-      {lines.map((line, i) => {
+      {mounted && lines.map((line, i) => {
         const { width, ascent, descent } = measureLine(line);
         const w = width * scale;
         const h = (ascent + descent) * scale;

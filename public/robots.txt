@@ -1,0 +1,16 @@
+# Liberado para o Google e para os robôs das IAs
+User-agent: *
+Allow: /
+
+# Busca e respostas de IA (ChatGPT, Perplexity, Claude, Copilot, Gemini)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://jhonathanhenrique.com.br/sitemap.xml
