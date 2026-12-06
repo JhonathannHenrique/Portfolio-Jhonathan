@@ -20,7 +20,6 @@ export default function Footer() {
               WhatsApp: {business.whatsapp}
             </a>
           </li>
-          <li>{business.hours}</li>
         </ul>
       </div>
     </footer>

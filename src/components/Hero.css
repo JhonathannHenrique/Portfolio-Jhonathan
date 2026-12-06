@@ -60,17 +60,8 @@
   text-wrap: balance;
 }
 
-.hero__lede {
-  max-width: 580px;
-  margin-top: 28px;
-  font-size: clamp(15px, 1.6vw, 17px);
-  line-height: 1.7;
-  color: var(--color-text-bright);
-  text-wrap: pretty;
-}
-
 .hero__cta {
-  margin-top: 34px;
+  margin-top: 40px;
 }
 
 .hero__scroll {
@@ -116,25 +107,10 @@
     letter-spacing: -0.02em;
   }
 
-  .hero__kicker {
-    letter-spacing: 0.2em;
-  }
-
-  .hero__lede {
-    margin-top: 22px;
-  }
-
-  .hero__cta {
+    .hero__cta {
     margin-top: 26px;
     padding: 14px 20px;
     font-size: 13px;
   }
 }
 
-@media (max-height: 700px) and (max-width: 620px) {
-  .hero {
-    height: auto;
-    min-height: 100svh;
-    padding: 110px 0 100px;
-  }
-}

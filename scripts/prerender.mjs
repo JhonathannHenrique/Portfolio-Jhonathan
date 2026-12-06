@@ -88,7 +88,7 @@ const llms = `# ${business.name}
 
 > ${description}
 
-${business.intro} Peça seu orçamento pelo WhatsApp: ${business.whatsapp}.
+${business.intro} Orçamentos pelo WhatsApp ou por e-mail.
 
 ## Serviços
 ${business.services.map((s) => `- ${s}`).join("\n")}
@@ -98,7 +98,6 @@ ${business.services.map((s) => `- ${s}`).join("\n")}
 - E-mail: ${profile.email}
 - Cidade: ${business.city}, ${business.state}
 - Atende: todo o Brasil, a partir de ${business.city}, no ${business.region}
-- Horário: ${business.hours}
 - Pagamento: ${business.payment}
 
 ## Perguntas frequentes

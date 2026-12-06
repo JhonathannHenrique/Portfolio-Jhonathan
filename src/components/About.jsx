@@ -1,4 +1,4 @@
-import { stats, education, highlights } from "../data";
+import { stats, education, highlights, business } from "../data";
 import { CodeIcon, PuzzleIcon, ChatIcon, GraduationCapIcon } from "./icons";
 import Typewriter from "./Typewriter";
 import "./About.css";
@@ -29,6 +29,8 @@ export default function About() {
 Sou desenvolvedor de software, formado em Análise e Desenvolvimento de Sistemas e atualmente cursando Pós-Graduação em Engenharia de Software.
 
 Neste espaço, compartilho minha trajetória, projetos e experiências no desenvolvimento de soluções digitais, explorando tecnologias, automação, inteligência artificial e desenvolvimento de sistemas.          </p>
+
+          <p className="about__text">{business.intro}</p>
 
           <ul className="about__stats">
             {stats.map((stat) => (

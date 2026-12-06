@@ -20,6 +20,10 @@
   color: var(--color-ink-soft);
 }
 
+.about__text + .about__text {
+  margin-top: 18px;
+}
+
 .about__link {
   color: var(--accent-to);
   text-decoration: underline;

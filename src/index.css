@@ -171,6 +171,18 @@ ul {
   transform: translateY(-2px);
 }
 
+.btn--code {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.btn__parens {
+  opacity: 0.55;
+}
+
 .btn--outline {
   border: 1px solid var(--color-border-dark);
   color: var(--color-text-bright);

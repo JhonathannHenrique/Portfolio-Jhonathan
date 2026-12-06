@@ -11,14 +11,21 @@ export default function Hero() {
 
       <div className="hero__content">
         <h1 className="hero__title">
-          <span className="hero__kicker">{business.headline}</span>{" "}
+          <span className="hero__kicker">{profile.role}</span>{" "}
           <span className="hero__name">{profile.name}</span>
         </h1>
 
-        <p className="hero__lede">{business.intro}</p>
-
-        <a href={business.whatsappUrl} target="_blank" rel="noreferrer" className="btn btn--accent hero__cta">
-          <WhatsappIcon width="18" height="18" /> Pedir orçamento no WhatsApp
+        <a
+          href={business.whatsappUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="btn btn--accent btn--code hero__cta"
+          aria-label="Iniciar um projeto pelo WhatsApp"
+        >
+          <WhatsappIcon width="18" height="18" />
+          <span>
+            iniciar_projeto<span className="btn__parens">()</span>
+          </span>
         </a>
       </div>
 
