@@ -1,0 +1,11 @@
+// Configuração do Cloudflare (Workers Builds). O site é estático: só a pasta dist/.
+// Sem este arquivo o deploy da main funcionava (o wrangler se configura sozinho),
+// mas a montagem das branches (`wrangler versions upload`) falhava.
+{
+  "name": "jhonathan",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
