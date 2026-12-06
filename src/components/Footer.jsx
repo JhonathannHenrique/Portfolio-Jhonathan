@@ -1,26 +1,46 @@
-import { business } from "../data";
+import { business, profile } from "../data";
 import "./Footer.css";
+
+const links = [
+  { label: "whatsapp", href: business.whatsappUrl, external: true },
+  { label: "email", href: `mailto:${profile.email}` },
+  { label: "github", href: profile.github, external: true },
+  { label: "linkedin", href: profile.linkedin, external: true },
+];
 
 export default function Footer() {
   return (
     <footer className="site-footer">
-      <div className="container site-footer__inner">
-        <p className="site-footer__brand">
-          <strong className="site-footer__name">{business.name}</strong>
-          <span className="site-footer__sep">·</span>
-          <span className="site-footer__tag">{business.headline}</span>
-        </p>
+      <div className="container">
+        <div className="site-footer__top">
+          <div className="site-footer__brand">
+            <strong className="site-footer__name">{business.name}</strong>
+            <span className="site-footer__comment">
+              // {business.headline}, {business.state}
+            </span>
+          </div>
 
-        <ul className="site-footer__info">
-          <li>
-            {business.city}, {business.state}
-          </li>
-          <li>
-            <a href={business.whatsappUrl} target="_blank" rel="noreferrer" className="site-footer__link">
-              WhatsApp: {business.whatsapp}
-            </a>
-          </li>
-        </ul>
+          <nav className="site-footer__links" aria-label="Contato e redes">
+            {links.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                className="site-footer__link"
+                {...(link.external ? { target: "_blank", rel: "noreferrer" } : {})}
+              >
+                {link.label}
+                <span className="btn__parens">()</span>
+              </a>
+            ))}
+          </nav>
+        </div>
+
+        <div className="site-footer__bottom">
+          <span>© {new Date().getFullYear()} {profile.name}</span>
+          <span>
+            build: <span className="site-footer__accent">React + Vite</span>
+          </span>
+        </div>
       </div>
     </footer>
   );

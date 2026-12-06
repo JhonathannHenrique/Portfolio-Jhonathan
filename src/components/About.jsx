@@ -25,11 +25,6 @@ export default function About() {
             Prazer, eu <Typewriter words={["sou o Jhonathan", "sou Desenvolvedor"]}/>.
           </h2>
 
-          <p className="about__text">
-Sou desenvolvedor de software, formado em Análise e Desenvolvimento de Sistemas e atualmente cursando Pós-Graduação em Engenharia de Software.
-
-Neste espaço, compartilho minha trajetória, projetos e experiências no desenvolvimento de soluções digitais, explorando tecnologias, automação, inteligência artificial e desenvolvimento de sistemas.          </p>
-
           <p className="about__text">{business.intro}</p>
 
           <ul className="about__stats">

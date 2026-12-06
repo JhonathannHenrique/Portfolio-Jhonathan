@@ -56,13 +56,14 @@ export const stack = [
   },
   {
     group: "Ferramentas",
-    items: ["Git", "Docker", "Figma", "Vite", "CI/CD"],
+    items: ["Git", "Docker", "Figma", "Excalidraw", "Vite", "CI/CD"],
   },
 ];
 
 export const projects = [
   {
     title: "Laura Marcelino",
+    type: "Site institucional",
     description:
       "Site institucional para social media e storymaker: apresentação de serviços, portfólio de trabalhos e contato.",
     tags: ["React", "Vite"],
@@ -71,6 +72,7 @@ export const projects = [
   },
   {
     title: "DVN Digital",
+    type: "Landing page",
     description:
       "Landing page para SaaS de gestão de agendamentos, com painel de horários, planos e captação de leads.",
     tags: ["React", "Vite"],
@@ -79,6 +81,7 @@ export const projects = [
   },
   {
     title: "Garagem Elshaday",
+    type: "Site institucional",
     description:
       "Site para estúdio de estética automotiva premium, com vitrine de serviços, depoimentos e agendamento online.",
     tags: ["HTML", "CSS", "JavaScript"],
@@ -87,6 +90,7 @@ export const projects = [
   },
   {
     title: "Parkiei",
+    type: "Landing page",
     description:
       "Landing page para app de mobilidade que mapeia vagas de estacionamento livres em tempo real, com visualização 3D do produto.",
     tags: ["HTML", "CSS", "JavaScript"],
@@ -95,6 +99,7 @@ export const projects = [
   },
   {
     title: "NR Detailer",
+    type: "Site institucional",
     description:
       "Site institucional para estúdio de estética automotiva, com carrossel de planos e vitrine de serviços.",
     tags: ["React", "Vite"],
@@ -103,6 +108,7 @@ export const projects = [
   },
   {
     title: "Voluntários do Conhecimento",
+    type: "Plataforma web",
     description:
       "Plataforma social que conecta professores voluntários a ONGs educacionais, ampliando o acesso à educação.",
     tags: ["React", "Vite"],
@@ -130,7 +136,7 @@ export const business = {
   payment: "PIX, cartão, dinheiro e transferência bancária",
   searches: ["criação de sites", "landing page", "site profissional"],
   intro:
-    "Atuo com criação de sites, landing pages focadas em conversão, automações e soluções com inteligência artificial. Baseado em Joinville, no Norte de Santa Catarina, atendo empresas e profissionais de todo o Brasil, com um objetivo claro: fortalecer a presença digital de cada cliente e transformar visitas em vendas.",
+    "Formado em Análise e Desenvolvimento de Sistemas e especializado em Engenharia de Software, desenvolvo sites, landing pages e sistemas pensados para gerar resultado, com automações e inteligência artificial que tiram o trabalho manual do caminho. De Joinville para todo o Brasil, ajudo empresas e profissionais a conquistar presença digital e transformar visitas em vendas.",
 };
 
 export const faq = [

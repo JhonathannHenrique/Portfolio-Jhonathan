@@ -21,7 +21,7 @@ export default function Contact() {
       <div className="container contact__bottom">
         <div className="contact__actions">
           <a href={business.whatsappUrl} target="_blank" rel="noreferrer" className="btn btn--accent">
-            <WhatsappIcon width="18" height="18" /> WhatsApp {business.whatsapp}
+            <WhatsappIcon width="18" height="18" /> WhatsApp
           </a>
           <a href={`mailto:${profile.email}`} className="btn btn--outline">
             <MailIcon width="18" height="18" /> {profile.email}
